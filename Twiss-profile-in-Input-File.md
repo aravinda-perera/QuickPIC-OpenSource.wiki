@@ -1,12 +1,8 @@
-## Modified Exerpt from UCLA-Plasma-Simulation-Group Wiki
-
-***
-
-### 3. Longitudinally ~~Gaussian~~ Piecewise beam with Twiss parameters
+## New Profile: Longitudinally Piecewise beam with Twiss parameters
 
 
 
-"**profile**" : 2 -- The profile ID for longitudinally piecewise beam with Twiss parameters. Each beam particle has the same charge.
+"**profile**" : 4 -- The profile ID for longitudinally piecewise beam with Twiss parameters. Each beam particle has the same charge.
 
 "**evolution**" : logical -- If it is true, the code will push the beam particles every time step.
 
