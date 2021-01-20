@@ -66,7 +66,7 @@ The radial size of the plateau is
 and the wall thickness is chosen as
 `d = a(1 - [(1 - 4H)^(1/4)])`, 
 
-where `H = (sigma_x^2 - sigma_y^2) / a^2`
+where `H = abs(sigma_x^2 - sigma_y^2) / a^2`
 
 so that the std. dev. in x and y, `sigma_x` and `sigma_y`, calculated from beta and emittance, are preserved.
 
