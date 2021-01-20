@@ -204,7 +204,7 @@ Allow a longitudinal multi-wavenumber sinusoidal shift to applied to the transve
 
 "**centroid_y**" : real array(3) -- The parameters define the centroid of the beam in y direction.
 
-> Note: partition allocation is done _before_ these offsets are added. There may be undefined behaviour for sufficiently large y-offsets. This will be addressed further in a future update.
+> Note: partition allocation is done _before_ these two offsets are added. There may be undefined behaviour for certain y-offsets, so using x-offsets only where possible is recommended. This will be addressed in a future update.
 
 "**alpha**" : real array(2) -- The alpha parameter for the beam in two transverse directions.
 
