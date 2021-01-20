@@ -152,7 +152,7 @@ This is derived from [the format of Profile 2](https://github.com/UCLA-Plasma-Si
 
 "**sigma**" : real array(3) -- The rms values for the beam size in each direction.
 
-"**zcut" **: real -- The z distance from the leading edge of the window for which no particles will be initialized
+"**zcut**": real -- The z distance from the leading edge of the window for which no particles will be initialized
 
 "**sigma_v**" : real array(3) -- The rms values for the beam momentum in each direction.
 
@@ -203,6 +203,8 @@ Allow a longitudinal multi-wavenumber sinusoidal shift to applied to the transve
 "**centroid_x**" : real array(3) -- The parameters define the centroid of the beam in x direction.
 
 "**centroid_y**" : real array(3) -- The parameters define the centroid of the beam in y direction.
+
+> Note: partition allocation is done _before_ these offsets are added. There may be undefined behaviour for sufficiently large y-offsets. This will be addressed further in a future update.
 
 "**alpha**" : real array(2) -- The alpha parameter for the beam in two transverse directions.
 
