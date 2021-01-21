@@ -56,7 +56,7 @@ This page contains information about using the _new_ beam profiles added here, r
 
 ### 5. Special profile: Longitudinally Piecewise beam with Twiss parameters (Heaviside+wall)
 
-This profile takes indentical input to Profile 4. Instead of a transverse Gaussian profile, it produces a transverse profile that is a radially symmetric plateau [1.0 for `r < a` and 0.0 otherwise], plus a circular 'wall' of thickness `d` from `r = a-d` to `r = a`. The height of the wall is modulated as `1.0 cos(2 phi)` where `phi` is the azimuthal angle in the x-y plane, such that the number density is non-negative.
+This profile takes identical input to Profile 4. Instead of a transverse Gaussian profile, it produces a transverse profile that is a radially symmetric plateau [1.0 for `r < a` and 0.0 otherwise], plus a circular 'wall' of thickness `d` from `r = a-d` to `r = a`. The height of the wall is modulated as `1.0 cos(2 phi)` where `phi` is the azimuthal angle in the x-y plane, so that the number density is non-negative everywhere.
 
 The radial size of the plateau and width of the wall are calculated using the unequal beta and emittance values. 
 
@@ -229,9 +229,9 @@ Allow a longitudinal multi-wavenumber sinusoidal shift to applied to the transve
 "**cen_phase**" : real array(*) -- sine phase values at each cen_start `radians`
 
 so that they can be combined as:
-> `offset_x_i = c0_i COS(angle_i) SIN( k(z - start_i) + phase_i)`
+> `offset_x_i = c0_i COS(angle_i) SIN( k_i(z - start_i) + phase_i)`
 
-> `offset_y_i = c0_i SIN(angle_i) SIN( k(z - start_i) + phase_i)`
+> `offset_y_i = c0_i SIN(angle_i) SIN( k_i(z - start_i) + phase_i)`
 
 > `total_offset = [ SUM over i (offset_x_i) , SUM over i (offset_y_i) ]`
 
